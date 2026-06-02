@@ -1,0 +1,11 @@
+model_id: Qwen/Qwen2.5-VL-7B-Instruct
+attn_implementation: sdpa
+load_in_4bit: true
+torch_dtype: bfloat16
+max_pixels: 1605632
+manifest_paths:
+  - data/manifests/validation.jsonl
+  - data/manifests/test.jsonl
+output_dir: artifacts/runs/qwen25vl_base_eval
+max_new_tokens: 64
+max_rows: null
